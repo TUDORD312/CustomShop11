@@ -1,0 +1,9 @@
+name: CustomShop
+version: 1.0
+main: com.customshop.CustomShop
+api-version: 1.21
+description: Custom Shop pentru SMP
+commands:
+  shop:
+    description: Deschide shopul
+    usage: /shop
